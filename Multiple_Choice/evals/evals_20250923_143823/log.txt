@@ -1,0 +1,18 @@
+[INFO] evaluate_mc: [MC] Eval start: 2025-09-23T14:38:23
+[INFO] evaluate_mc: Saving artifacts under: evals/evals_20250923_143823
+[INFO] evaluate_mc: Has gold labels: True
+[INFO] evaluate_mc: [MC] wrote predictions -> evals/evals_20250923_143823/prediction.csv
+[INFO] evaluate_mc: [MC] 4-way accuracy: 0.2486  (748/3009) | pool=max, T=1.0
+
+=== SUMMARY ===
+Model dir:     ckpts/IDEA-CCNL/Erlangshen-UniMC-DeBERTa-v2-330M-Chinese_20250922_183341/checkpoint-132705
+Pairs file:    dataset/valid_mc_pairs.json
+Has gold:      True
+pooling:       max
+temperature:   1.0
+max_length:    512
+doc_stride:    128
+batch_size:    64
+Accuracy:      0.2486
+Elapsed (min): 4.21
+[INFO] evaluate_mc: [MC] Eval COMPLETE. Elapsed 4.21 min. Logs at evals/evals_20250923_143823/log.txt

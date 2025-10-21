@@ -1,0 +1,19 @@
+Span Selection Evaluation Report
+================================
+Start time:         2025-09-18T22:18:12
+End time:           2025-09-19T00:13:47
+Elapsed (seconds):  6935.04
+Elapsed (minutes):  115.58
+
+Model dir:          outputs/qa_checkpoints_20250918_182128/checkpoint-5190
+Valid file:         ./dataset/valid_processed.json
+Examples:           3009
+Features (windows): 3941
+Batch size:         16
+AMP:                True
+max_length:         512
+doc_stride:         128
+
+Exact Match (EM):   82.15
+[INFO] evaluate_qa: Saved timing/EM report: outputs/evals_20250918_221812/log.txt
+[INFO] evaluate_qa: Evaluation COMPLETE.
